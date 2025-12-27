@@ -11,3 +11,7 @@ import (
 	"strings"
 )
 
+type Engine struct {
+	assetKey []byte
+}
+
