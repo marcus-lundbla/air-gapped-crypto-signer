@@ -17,3 +17,12 @@ type Engine struct {
 	assetKey []byte
 }
 
+func NewEngine(key []byte) (*Engine, error) {
+	if len(key) < 16 {
+		return nil, fmt.Errorf("signing key must be at least 16 bytes")
+	}
+	copied := make([]byte, len(key))
+	copy(copied, key)
+	return &Engine{assetKey: copied}, nil
+}
+
