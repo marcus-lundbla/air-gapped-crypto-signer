@@ -17,6 +17,8 @@ type Engine struct {
 	assetKey []byte
 }
 
+// NewEngine builds an engine from a caller supplied signing key. The key is
+// copied so later mutation by the caller cannot change behavior.
 func NewEngine(key []byte) (*Engine, error) {
 	if len(key) < 16 {
 		return nil, fmt.Errorf("signing key must be at least 16 bytes")
