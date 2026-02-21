@@ -40,3 +40,13 @@ type canonicalRequest struct {
 	Memo    string   `json:"memo"`
 }
 
+func Canonicalize(r Request) ([]byte, error) {
+	if err := r.Validate(); err != nil {
+		return nil, err
+	}
+	inputs := make([]Input, len(r.Inputs))
+	copy(inputs, r.Inputs)
+	sort.Slice(inputs, func(i, j int) bool {
+		if inputs[i].Outpoint != inputs[j].Outpoint {
+			return inputs[i].Outpoint < inputs[j].Outpoint
+		}
