@@ -28,6 +28,8 @@ func NewEngine(key []byte) (*Engine, error) {
 	return &Engine{assetKey: copied}, nil
 }
 
+// canonicalRequest is the deterministic byte form used for hashing. Map
+// ordering is avoided by using fixed struct fields and sorted inputs.
 type canonicalRequest struct {
 	Asset   string   `json:"asset"`
 	Chain   string   `json:"chain"`
