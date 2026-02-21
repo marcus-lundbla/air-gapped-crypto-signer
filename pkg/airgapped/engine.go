@@ -40,6 +40,7 @@ type canonicalRequest struct {
 	Memo    string   `json:"memo"`
 }
 
+// Canonicalize returns the stable byte encoding of a request.
 func Canonicalize(r Request) ([]byte, error) {
 	if err := r.Validate(); err != nil {
 		return nil, err
