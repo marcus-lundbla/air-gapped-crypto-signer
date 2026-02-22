@@ -73,3 +73,12 @@ func Canonicalize(r Request) ([]byte, error) {
 	return json.Marshal(canon)
 }
 
+func Digest(r Request) (string, error) {
+	canon, err := Canonicalize(r)
+	if err != nil {
+		return "", err
+	}
+	sum := sha256.Sum256(canon)
+	return hex.EncodeToString(sum[:]), nil
+}
+
