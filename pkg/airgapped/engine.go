@@ -83,3 +83,11 @@ func Digest(r Request) (string, error) {
 	return hex.EncodeToString(sum[:]), nil
 }
 
+func (e *Engine) Review(r Request) (Review, error) {
+	if err := r.Validate(); err != nil {
+		return Review{}, err
+	}
+	var totalIn, totalOut uint64
+	for _, in := range r.Inputs {
+		totalIn += in.Amount
+	}
