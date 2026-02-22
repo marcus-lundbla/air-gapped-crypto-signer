@@ -91,3 +91,14 @@ func (e *Engine) Review(r Request) (Review, error) {
 	for _, in := range r.Inputs {
 		totalIn += in.Amount
 	}
+	for _, out := range r.Outputs {
+		totalOut += out.Amount
+	}
+	if totalOut > totalIn {
+		return Review{}, fmt.Errorf("outputs (%d) exceed inputs (%d)", totalOut, totalIn)
+	}
+	fee := totalIn - totalOut
+	digest, err := Digest(r)
+	if err != nil {
+		return Review{}, err
+	}
