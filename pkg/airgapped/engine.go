@@ -128,3 +128,11 @@ func (e *Engine) Review(r Request) (Review, error) {
 	}, nil
 }
 
+func (e *Engine) warnings(r Request, totalIn, fee uint64) []string {
+	out := make([]string, 0, 4)
+	if totalIn > 0 && fee*100 > totalIn*10 {
+		out = append(out, "fee exceeds 10 percent of inputs")
+	}
+	if len(r.Inputs) > 8 {
+		out = append(out, "transaction spends more than 8 inputs")
+	}
