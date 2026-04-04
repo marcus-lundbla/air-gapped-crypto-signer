@@ -128,6 +128,7 @@ func (e *Engine) Review(r Request) (Review, error) {
 	}, nil
 }
 
+// warnings flags request shapes that deserve a second look on screen.
 func (e *Engine) warnings(r Request, totalIn, fee uint64) []string {
 	out := make([]string, 0, 4)
 	if totalIn > 0 && fee*100 > totalIn*10 {
