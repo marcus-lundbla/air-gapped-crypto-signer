@@ -155,3 +155,15 @@ func (e *Engine) Sign(r Request) (Signed, error) {
 	if err != nil {
 		return Signed{}, err
 	}
+	mac := hmac.New(sha256.New, e.assetKey)
+	mac.Write([]byte(digest))
+	sig := base64.StdEncoding.EncodeToString(mac.Sum(nil))
+	payload := fmt.Sprintf("%s|%s|%s", r.Asset, digest, sig)
+	return Signed{
+		Digest:    digest,
+		Signature: sig,
+		Payload:   payload,
+		Asset:     r.Asset,
+	}, nil
+}
+
