@@ -169,3 +169,11 @@ func (e *Engine) Sign(r Request) (Signed, error) {
 	}, nil
 }
 
+func (e *Engine) Verify(r Request, s Signed) (bool, error) {
+	if e == nil || len(e.assetKey) == 0 {
+		return false, fmt.Errorf("engine is not initialized")
+	}
+	digest, err := Digest(r)
+	if err != nil {
+		return false, err
+	}
