@@ -147,3 +147,11 @@ func (e *Engine) warnings(r Request, totalIn, fee uint64) []string {
 	return out
 }
 
+func (e *Engine) Sign(r Request) (Signed, error) {
+	if e == nil || len(e.assetKey) == 0 {
+		return Signed{}, fmt.Errorf("engine is not initialized")
+	}
+	digest, err := Digest(r)
+	if err != nil {
+		return Signed{}, err
+	}
