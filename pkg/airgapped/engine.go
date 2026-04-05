@@ -177,3 +177,12 @@ func (e *Engine) Verify(r Request, s Signed) (bool, error) {
 	if err != nil {
 		return false, err
 	}
+	if s.Digest != digest {
+		return false, nil
+	}
+	mac := hmac.New(sha256.New, e.assetKey)
+	mac.Write([]byte(digest))
+	expected := base64.StdEncoding.EncodeToString(mac.Sum(nil))
+	return hmac.Equal([]byte(expected), []byte(s.Signature)), nil
+}
+
