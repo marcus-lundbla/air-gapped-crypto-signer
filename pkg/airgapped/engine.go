@@ -169,6 +169,8 @@ func (e *Engine) Sign(r Request) (Signed, error) {
 	}, nil
 }
 
+// Verify recomputes the signature for a signed payload and reports whether it
+// matches the digest carried in the payload.
 func (e *Engine) Verify(r Request, s Signed) (bool, error) {
 	if e == nil || len(e.assetKey) == 0 {
 		return false, fmt.Errorf("engine is not initialized")
