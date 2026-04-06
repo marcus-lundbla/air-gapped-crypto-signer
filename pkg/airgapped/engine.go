@@ -188,3 +188,9 @@ func (e *Engine) Verify(r Request, s Signed) (bool, error) {
 	return hmac.Equal([]byte(expected), []byte(s.Signature)), nil
 }
 
+func RenderReview(rv Review) string {
+	var b strings.Builder
+	fmt.Fprintf(&b, "Asset:      %s\n", rv.Asset)
+	fmt.Fprintf(&b, "Chain:      %s\n", rv.Chain)
+	fmt.Fprintf(&b, "Total in:   %d\n", rv.TotalIn)
+	fmt.Fprintf(&b, "Total out:  %d\n", rv.TotalOut)
