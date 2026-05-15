@@ -200,3 +200,16 @@ func RenderReview(rv Review) string {
 	for _, addr := range rv.Recipients {
 		fmt.Fprintf(&b, "  - %s\n", addr)
 	}
+	if rv.Memo != "" {
+		fmt.Fprintf(&b, "Memo:       %s\n", rv.Memo)
+	}
+	if len(rv.Warnings) == 0 {
+		b.WriteString("Warnings:   none\n")
+		return b.String()
+	}
+	b.WriteString("Warnings:\n")
+	for _, w := range rv.Warnings {
+		fmt.Fprintf(&b, "  - %s\n", w)
+	}
+	return b.String()
+}
