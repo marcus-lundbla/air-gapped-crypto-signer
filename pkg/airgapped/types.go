@@ -11,3 +11,8 @@ type Input struct {
 	Address  string `json:"address"`
 }
 
+type Output struct {
+	Address string `json:"address"`
+	Amount  uint64 `json:"amount"`
+}
+
