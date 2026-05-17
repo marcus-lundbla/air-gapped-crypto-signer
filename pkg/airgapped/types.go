@@ -11,6 +11,7 @@ type Input struct {
 	Address  string `json:"address"`
 }
 
+// Output describes a destination and the amount sent to it.
 type Output struct {
 	Address string `json:"address"`
 	Amount  uint64 `json:"amount"`
