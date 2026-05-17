@@ -43,3 +43,10 @@ type Review struct {
 	Memo       string   `json:"memo"`
 }
 
+type Signed struct {
+	Digest    string `json:"digest"`
+	Signature string `json:"signature"`
+	Payload   string `json:"payload"`
+	Asset     string `json:"asset"`
+}
+
