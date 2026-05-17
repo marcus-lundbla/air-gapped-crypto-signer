@@ -29,6 +29,7 @@ type Request struct {
 	Memo    string   `json:"memo"`
 }
 
+// Review is the human-readable summary presented before signing.
 type Review struct {
 	Asset      string   `json:"asset"`
 	Chain      string   `json:"chain"`
