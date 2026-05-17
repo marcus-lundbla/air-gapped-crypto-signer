@@ -17,6 +17,8 @@ type Output struct {
 	Amount  uint64 `json:"amount"`
 }
 
+// Request is the unsigned transaction payload that is reviewed and signed
+// entirely offline. FeeRate is in atomic units per byte.
 type Request struct {
 	Asset   string   `json:"asset"`
 	Chain   string   `json:"chain"`
