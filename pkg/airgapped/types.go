@@ -51,3 +51,10 @@ type Signed struct {
 	Asset     string `json:"asset"`
 }
 
+func (r Request) Validate() error {
+	if r.Asset == "" {
+		return fmt.Errorf("asset is required")
+	}
+	if r.Chain == "" {
+		return fmt.Errorf("chain is required")
+	}
