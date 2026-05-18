@@ -43,6 +43,7 @@ type Review struct {
 	Memo       string   `json:"memo"`
 }
 
+// Signed is the offline signing result, ready for transport by QR or file.
 type Signed struct {
 	Digest    string `json:"digest"`
 	Signature string `json:"signature"`
