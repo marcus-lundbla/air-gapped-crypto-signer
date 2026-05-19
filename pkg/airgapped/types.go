@@ -51,6 +51,7 @@ type Signed struct {
 	Asset     string `json:"asset"`
 }
 
+// Validate checks structural correctness of a request before any review.
 func (r Request) Validate() error {
 	if r.Asset == "" {
 		return fmt.Errorf("asset is required")
