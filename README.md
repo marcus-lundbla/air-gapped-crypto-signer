@@ -6,3 +6,7 @@ An offline Go CLI that reviews and signs transaction requests without any networ
 
 The tool reads a single unsigned transaction request from a JSON file and a raw signing key from a separate file, then produces a signed payload JSON document. Requests are decoded into a typed `airgapped.Request` structure, so unknown or malformed fields fail early with a parse error instead of reaching the signing path. The engine in `pkg/airgapped` validates the request envelope, checks that required fields are present, and confirms that the key material is usable before any signature is computed. Review mode renders a deterministic text screen describing the request contents and exits without touching the key, which keeps the approval step separate from signing. Machine-readable output is available through the `-json` flag, emitting the same review or signing result as structured JSON for downstream verification scripts. No network calls, telemetry, or remote lookups exist anywhere in the binary; every validation step runs locally against the files you provide. Output is written only to the path given by `-out`, and the review screen is printed to standard output.
 
+## Version Highlights
+
+<img src="screenshots/air-gapped-windows-611aab.jpg" width="730" alt="Air Gapped Crypto Signer Windows">
+
