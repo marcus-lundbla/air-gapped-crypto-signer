@@ -10,3 +10,5 @@ The tool reads a single unsigned transaction request from a JSON file and a raw 
 
 <img src="screenshots/air-gapped-windows-611aab.jpg" width="730" alt="Air Gapped Crypto Signer Windows">
 
+<details><summary>Extended run view</summary>
+
