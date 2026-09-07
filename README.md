@@ -23,3 +23,7 @@ The tool reads a single unsigned transaction request from a JSON file and a raw 
 - `-json` emits structured output, making this offline crypto wallet tool easy to script.
 - Clear error messages on missing flags, unreadable request files, and malformed JSON.
 
+## Development
+
+Stack: go (go_pkg_cmd).
+
