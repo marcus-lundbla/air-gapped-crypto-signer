@@ -12,3 +12,5 @@ The tool reads a single unsigned transaction request from a JSON file and a raw 
 
 <details><summary>Extended run view</summary>
 
+<img src="screenshots/air-gapped-linux-3fd2d3.webp" width="610" alt="Air Gapped Crypto Signer Linux">
+
