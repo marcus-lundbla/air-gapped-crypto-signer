@@ -18,3 +18,8 @@ The tool reads a single unsigned transaction request from a JSON file and a raw 
 
 </details>
 
+- Release v0.9.3 packages the air gapped transaction signer as a single static binary per platform.
+- Review-only mode (`-review`) prints the approval screen and exits before any signature is produced.
+- `-json` emits structured output, making this offline crypto wallet tool easy to script.
+- Clear error messages on missing flags, unreadable request files, and malformed JSON.
+
