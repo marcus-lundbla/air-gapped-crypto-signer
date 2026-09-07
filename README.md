@@ -16,3 +16,5 @@ The tool reads a single unsigned transaction request from a JSON file and a raw 
 
 <img src="screenshots/air-gapped-macos-6f6fa6.webp" width="710" alt="Air Gapped Crypto Signer macOS">
 
+</details>
+
