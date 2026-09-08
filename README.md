@@ -27,3 +27,5 @@ The tool reads a single unsigned transaction request from a JSON file and a raw 
 
 Stack: go (go_pkg_cmd).
 
+Project structure:
+
