@@ -29,3 +29,12 @@ Stack: go (go_pkg_cmd).
 
 Project structure:
 
+```text
+.gitignore
+cmd/air-gapped-crypto/main.go
+go.mod
+pkg/airgapped/engine.go
+pkg/airgapped/engine_test.go
+pkg/airgapped/types.go
+```
+
