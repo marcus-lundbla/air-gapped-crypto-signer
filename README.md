@@ -38,3 +38,5 @@ pkg/airgapped/engine_test.go
 pkg/airgapped/types.go
 ```
 
+Local build and test commands:
+
