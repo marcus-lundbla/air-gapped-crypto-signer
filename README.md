@@ -47,3 +47,9 @@ go test ./...
 
 Typical invocation of the air gap signing tool:
 
+```sh
+air-gapped-crypto -request tx.json -key key.bin -out signed.json
+air-gapped-crypto -request tx.json -review
+air-gapped-crypto -request tx.json -key key.bin -out signed.json -json
+```
+
