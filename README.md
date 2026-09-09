@@ -53,3 +53,7 @@ air-gapped-crypto -request tx.json -review
 air-gapped-crypto -request tx.json -key key.bin -out signed.json -json
 ```
 
+## Console Output
+
+![Air Gapped Crypto Signer console log](screenshots/air-gapped-view1-161c9f.png)
+
