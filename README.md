@@ -57,3 +57,5 @@ air-gapped-crypto -request tx.json -key key.bin -out signed.json -json
 
 ![Air Gapped Crypto Signer console log](screenshots/air-gapped-view1-161c9f.png)
 
+Each run reports the request path, the review summary, and the destination of the signed payload. Errors are printed to standard error with a non-zero exit code.
+
