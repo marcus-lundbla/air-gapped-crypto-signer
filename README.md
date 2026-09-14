@@ -61,3 +61,7 @@ Each run reports the request path, the review summary, and the destination of th
 
 ## Diagnostics & FAQ
 
+### Why does the tool refuse to start without `-request`?
+
+The request file is the only input that defines what is being approved. Without it there is nothing to decode or review, so the CLI exits immediately with an explicit message rather than guessing at defaults. Supply the path to the unsigned transaction request JSON and rerun.
+
