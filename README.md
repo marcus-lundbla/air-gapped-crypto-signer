@@ -69,3 +69,7 @@ The request file is the only input that defines what is being approved. Without 
 
 Review mode prints the deterministic approval screen and exits without loading key material or producing output. Signing mode reads the key file, validates the request, and writes the signed payload to the `-out` path. Use review first on the offline machine, then sign after the details match your expectations.
 
+### How should I move files across the gap?
+
+Copy the request JSON into the offline host on removable media, run the cold wallet signer cli there, and carry the signed payload back out on the same media. Keep the key file on the offline host only. Because the binary performs no network access, no firewall exceptions are needed.
+
