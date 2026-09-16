@@ -65,3 +65,7 @@ Each run reports the request path, the review summary, and the destination of th
 
 The request file is the only input that defines what is being approved. Without it there is nothing to decode or review, so the CLI exits immediately with an explicit message rather than guessing at defaults. Supply the path to the unsigned transaction request JSON and rerun.
 
+### What is the difference between review mode and signing mode?
+
+Review mode prints the deterministic approval screen and exits without loading key material or producing output. Signing mode reads the key file, validates the request, and writes the signed payload to the `-out` path. Use review first on the offline machine, then sign after the details match your expectations.
+
