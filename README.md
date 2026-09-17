@@ -77,3 +77,9 @@ Copy the request JSON into the offline host on removable media, run the cold wal
 
 The decoder expects a strict JSON object matching the request schema, so trailing commas, comments, or extra wrapper fields will be rejected. Re-export the request from your online tooling and confirm the file is valid JSON before retrying.
 
+## Version Log
+
+- v0.9.3 — structured JSON output via `-json`, clearer flag validation errors, expanded engine tests.
+- v0.9.2 — review screen formatting improvements and deterministic field ordering.
+- v0.9.1 — initial public release of the air gapped wallet signer with review and signing modes.
+
