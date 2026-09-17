@@ -73,3 +73,7 @@ Review mode prints the deterministic approval screen and exits without loading k
 
 Copy the request JSON into the offline host on removable media, run the cold wallet signer cli there, and carry the signed payload back out on the same media. Keep the key file on the offline host only. Because the binary performs no network access, no firewall exceptions are needed.
 
+### Why do I get a parse error on my request file?
+
+The decoder expects a strict JSON object matching the request schema, so trailing commas, comments, or extra wrapper fields will be rejected. Re-export the request from your online tooling and confirm the file is valid JSON before retrying.
+
