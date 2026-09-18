@@ -83,3 +83,6 @@ The decoder expects a strict JSON object matching the request schema, so trailin
 - v0.9.2 — review screen formatting improvements and deterministic field ordering.
 - v0.9.1 — initial public release of the air gapped wallet signer with review and signing modes.
 
+## Licensing & Notice
+
+Released under the MIT License; see [LICENSE](LICENSE) for the full text. This project is an air gapped wallet signer utility provided as-is for offline review and signing workflows, without warranty of any kind.
