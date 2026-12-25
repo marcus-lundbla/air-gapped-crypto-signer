@@ -1,3 +1,3 @@
-module air-gapped-crypto-signer
+module github.com/marcus-lundbla/air-gapped-crypto-signer
 
 go 1.22
